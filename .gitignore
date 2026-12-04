@@ -12,6 +12,10 @@
 *.fdb_latexmk
 *.xdv
 *.pdf
+# Keep the finished main article available directly in the repository.
+!/article.pdf
+# Figures are source assets required to build the main article.
+!/figures/*.pdf
 
 /build/
 example/build/*

@@ -5,6 +5,8 @@ LaTeX-шаблон статьи для сборника НИТУ «МИСиС»:
 
 Шаблон воспроизводит оформление эталонной статьи. **Параметры вёрстки заданы в `misisarticle.cls`** — в `.tex`-файле остаётся текст и команды титула.
 
+Основная статья в репозитории — «Динамика дискового маятника в разреженном потоке при произвольном креплении диска». Исходник находится в `article.tex`, рисунки — в `figures/`.
+
 ## Быстрый старт
 
 1. Откройте `article.tex`.
@@ -22,7 +24,7 @@ make dist
 
 1. New Project → Upload Project → `dist/misis-article.zip`.
 2. Menu → Compiler → **XeLaTeX**.
-3. Главный файл — `article.tex`. Заполните блоки и нажмите Recompile.
+3. Главный файл — `article.tex`. Нажмите Recompile.
 
 ### Локально
 
@@ -77,7 +79,8 @@ xelatex article.tex && xelatex article.tex
 
 | Файл | Назначение |
 |------|------------|
-| `article.tex` | Пустой шаблон |
+| `article.tex` | Исходник статьи о дисковом маятнике |
+| `figures/` | Рисунки основной статьи |
 | `misisarticle.cls` | Класс оформления |
 | `example/` | Эталонная статья для проверки класса, в zip для Overleaf не входит |
 | `Makefile` | `make article`, `make example`, `make dist` |
